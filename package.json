@@ -1,0 +1,21 @@
+{
+  "name": "autoseller-backend",
+  "version": "1.0.0",
+  "description": "AutoSeller - WhatsApp & Telegram Bridge Backend",
+  "main": "autoseller-backend.js",
+  "scripts": {
+    "start": "node autoseller-backend.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.25.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
